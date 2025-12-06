@@ -1,0 +1,21 @@
+{
+  "name": "api20251206",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "servidor": "node ./src/servidor/servidor.servidor",
+    "start:dev": "nodemon ./src/app",
+    "start": "node ./src/app"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11"
+  },
+  "type": "module"
+}
